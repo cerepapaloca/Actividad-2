@@ -5,4 +5,5 @@ public enum StatusProduct {
     LEAVING,
     IN_USE,
     ARRIVING,
+    UNKNOWN;
 }

@@ -1,5 +1,6 @@
 package co.edu.udec.produccionfabrica.domain.model;
 
+import co.edu.udec.produccionfabrica.domain.enums.StatusProduct;
 import co.edu.udec.produccionfabrica.domain.exceptions.InvalidNameException;
 import co.edu.udec.produccionfabrica.domain.valueobjects.IdMaterial;
 import lombok.Getter;
@@ -40,6 +41,7 @@ public class RawMaterial {
     private final String material;
 
     private double cost;
+    private StatusProduct status = StatusProduct.UNKNOWN;
     private String supplier;
 
     public static int getAmountExistence(@NotNull String material) {
