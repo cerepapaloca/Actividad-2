@@ -1,5 +1,6 @@
 package co.edu.udec.produccionfabrica.model;
 
+import co.edu.udec.produccionfabrica.valueobjects.IdMaterial;
 import lombok.Getter;
 import lombok.Setter;
 import org.jetbrains.annotations.NotNull;
@@ -29,7 +30,7 @@ public class RawMaterial {
     // El Set es muy rápido iterando
     private static final Set<RawMaterial> rawMaterials = new HashSet<>();
 
-    private final UUID uuid = UUID.randomUUID();
+    private final IdMaterial idMaterial = new IdMaterial(UUID.randomUUID());
     @NotNull
     private final Unit unit;
     @NotNull
