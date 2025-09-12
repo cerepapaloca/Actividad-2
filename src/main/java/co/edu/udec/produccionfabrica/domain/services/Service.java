@@ -5,7 +5,7 @@ import co.edu.udec.produccionfabrica.domain.model.RawMaterial;
 import org.jetbrains.annotations.NotNull;
 
 
-public class Service implements Specification<RawMaterial> {
+public class Service implements conditionArrival<RawMaterial> {
     @Override
     public boolean isArrived(@NotNull RawMaterial rawMaterial) {
         return rawMaterial.getStatus() == StatusProduct.IN_STOCK;

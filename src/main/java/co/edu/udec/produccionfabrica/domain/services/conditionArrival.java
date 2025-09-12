@@ -1,5 +1,5 @@
 package co.edu.udec.produccionfabrica.domain.services;
 
-public interface Specification<T> {
+public interface conditionArrival<T> {
     boolean isArrived(T t);
 }
