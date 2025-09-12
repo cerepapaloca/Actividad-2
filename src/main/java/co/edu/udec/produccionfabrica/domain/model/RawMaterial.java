@@ -1,6 +1,7 @@
-package co.edu.udec.produccionfabrica.model;
+package co.edu.udec.produccionfabrica.domain.model;
 
-import co.edu.udec.produccionfabrica.valueobjects.IdMaterial;
+import co.edu.udec.produccionfabrica.domain.exceptions.InvalidNameException;
+import co.edu.udec.produccionfabrica.domain.valueobjects.IdMaterial;
 import lombok.Getter;
 import lombok.Setter;
 import org.jetbrains.annotations.NotNull;
@@ -15,12 +16,14 @@ public class RawMaterial {
 
     public RawMaterial(@NotNull Unit unit, @NotNull String material) {
         this.unit = unit;
+        if (material.isBlank()) throw new InvalidNameException("Material cannot be blank");
         this.material = material;
         rawMaterials.add(this);
     }
 
     public RawMaterial(@NotNull Unit unit, @NotNull String material, double cost, String supplier) {
         this.unit = unit;
+        if (material.isBlank()) throw new InvalidNameException("Material cannot be blank");
         this.material = material;
         this.cost = cost;
         this.supplier = supplier;

@@ -1,4 +1,4 @@
-package co.edu.udec.produccionfabrica.valueobjects;
+package co.edu.udec.produccionfabrica.domain.valueobjects;
 
 import org.jetbrains.annotations.NotNull;
 

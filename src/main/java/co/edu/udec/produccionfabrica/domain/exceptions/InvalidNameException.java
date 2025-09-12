@@ -1,0 +1,7 @@
+package co.edu.udec.produccionfabrica.domain.exceptions;
+
+public class InvalidNameException extends RuntimeException {
+    public InvalidNameException(String message) {
+        super(message);
+    }
+}
