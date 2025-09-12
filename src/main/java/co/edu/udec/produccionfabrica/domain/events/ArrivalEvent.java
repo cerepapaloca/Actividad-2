@@ -1,4 +1,6 @@
 package co.edu.udec.produccionfabrica.domain.events;
 
-public record ArrivalEvent(String material, double cost, String supplier) {
+import java.time.LocalDateTime;
+
+public record ArrivalEvent(String material, LocalDateTime arrivalTime) {
 }

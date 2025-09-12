@@ -4,6 +4,7 @@ import co.edu.udec.produccionfabrica.domain.enums.StatusProduct;
 import co.edu.udec.produccionfabrica.domain.model.RawMaterial;
 import org.jetbrains.annotations.NotNull;
 
+
 public class Service implements Specification<RawMaterial> {
     @Override
     public boolean isArrived(@NotNull RawMaterial rawMaterial) {
